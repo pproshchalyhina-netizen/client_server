@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Тестер — Клієнт-сервер</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1> API Тестер сервера</h1>
+            <p>Перевірка роботи Node.js сервера в реальному часі</p>
+        </header>
+
+        <div class="buttons">
+            <button id="btnMain" class="btn btn-primary">
+                <span class="icon"> </span> Головна сторінка (GET /)
+            </button>
+            <button id="btnStatus" class="btn btn-success">
+                <span class="icon"> </span> Статус сервера (GET /status)
+            </button>
+            <button id="btnSendData" class="btn btn-accent">
+                <span class="icon"> </span> Надіслати дані (POST /data)
+            </button>
+        </div>
+
+        <div class="card">
+            <h2>Відповідь сервера</h2>
+            <div id="output" class="output">Натисни кнопку, щоб виконати запит...</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
